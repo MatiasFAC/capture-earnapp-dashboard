@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  capture-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: capture-api-dev
+    ports:
+      - "8000:8000"
+    environment:
+      API_KEY: changeme
+    volumes:
+      - ./app/state:/app/state
+    restart: unless-stopped

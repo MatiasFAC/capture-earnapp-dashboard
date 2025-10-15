@@ -1,0 +1,10 @@
+services:
+  capture-api:
+    image: matias1araya/earnapp-dashboard-api:latest
+    ports:
+      - "8000:8000"
+    environment:
+      API_KEY: changeme
+    volumes:
+      - ./state:/app/state
+    restart: unless-stopped

@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Playwright storage states and profiles
+state/
+
+# Screenshots and outputs
+app/output/
+
+# Logs
+*.log
+
+# MacOS noise
+.DS_Store
+
+.vscode/
